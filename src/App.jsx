@@ -182,7 +182,7 @@ function App() {
                 ) : (
                   <>
                     <span
-                      className={`min-w-0 flex-1 break-words text-sm ${
+                      className={`min-w-0 flex-1 wrap-break-word text-sm ${
                         task.completed
                           ? 'text-slate-400 line-through'
                           : 'text-slate-700'
